@@ -1,0 +1,48 @@
+
+[
+  {
+    "id": 1,
+    "image": "https://d2xsxph8kpxj0f.cloudfront.net/310519663363149255/Mo36FtLPvcATCppMELe4uy/safedoc-dashboard-fReESzZBbFubpn3BDk7mW5.webp",
+    "title": "KnowFlow - AI Knowledge Management System",
+    "description": "An AI-powered knowledge management platform that allows users to upload documents, generate summaries, extract information, and ask questions using RAG and LLMs.",
+    "tags": ["React", "Node.js", "Express.js", "MongoDB", "LLM", "RAG"],
+    "repoLink": "https://github.com/YOUR_USERNAME/knowflow",
+    "demoLink": "https://knowflow-demo.vercel.app"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1634084462412-b54873c0a56d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "title": "Jobify - Job Portal Application",
+    "description": "A full-stack job portal where recruiters can publish job openings and candidates can explore opportunities, apply for jobs, and manage their applications.",
+    "tags": ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Tailwind CSS"],
+    "repoLink": "https://github.com/YOUR_USERNAME/job-portal",
+    "demoLink": "https://jobify-demo.vercel.app"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1777503810337-e78757a41278?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "title": "LearnHub - Learning Management System",
+    "description": "A full-stack learning management platform where instructors can create and manage courses while students can enroll, access learning materials, and track their progress.",
+    "tags": ["React", "Redux Toolkit", "Node.js", "MongoDB", "Cloudinary", "Express.js"],
+    "repoLink": "https://github.com/YOUR_USERNAME/lms",
+    "demoLink": "https://learnhub-demo.vercel.app"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1775441031103-1d559a6f91cd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    "title": "AI Interviewer - Interview Preparation Platform",
+    "description": "An AI-powered interview preparation application that helps candidates practice interviews, generate relevant questions, and receive intelligent feedback.",
+    "tags": ["React", "Node.js", "Express.js", "MongoDB", "OpenRouter AI", "REST API"],
+    "repoLink": "https://github.com/YOUR_USERNAME/ai-interviewer",
+    "demoLink": null
+  },
+  {
+    "id": 5,
+    "image": "https://useme-prod-public.s3.amazonaws.com/portfolio/069/380969/Zrzut_ekranu_2025-12-20_o_09.00.24.png",
+    "title": "macOS - Interactive Developer Portfolio",
+    "description": "A macOS-inspired interactive developer portfolio featuring draggable windows, a resizable PDF resume, project showcase, music player, and an interactive terminal.",
+    "tags": ["React", "JavaScript", "SCSS", "React RND", "Vite", "CSS"],
+    "repoLink": "https://github.com/YOUR_USERNAME/mac-os-portfolio",
+    "demoLink": "https://mac-os-portfolio.vercel.app"
+  }
+]
