@@ -1,7 +1,8 @@
+
 import React from "react";
 import githubData from "../../assets/github.json";
 import MacWindow from "./MacWindow";
-import "./github.scss"
+import "./github.scss";
 
 const GitCard = ({
   data = {
@@ -21,24 +22,30 @@ const GitCard = ({
       <p className="description">{data.description}</p>
 
       <div className="tags">
-        {data.tags.map((tag) => (
-          <p className="tag">{tag}</p>
+        {data.tags.map((tag, index) => (
+          <p className="tag" key={`${data.id}-${index}`}>
+            {tag}
+          </p>
         ))}
       </div>
+
       <div className="urls">
         <a href={data.repoLink}>Repository</a>
-        { data.demoLink && <a href={data.demoLink}>Demo Link</a>}
+        {data.demoLink && <a href={data.demoLink}>Demo Link</a>}
       </div>
     </div>
   );
 };
 
-const Github = ({windowName,  setWindowsState}) => {
+const Github = ({ windowName, setWindowsState }) => {
   return (
-    <MacWindow windowName = "github"   setWindowsState={setWindowsState}>
+    <MacWindow
+      windowName="github"
+      setWindowsState={setWindowsState}
+    >
       <div className="cards">
         {githubData.map((project) => {
-          return <GitCard data = {project}/>
+          return <GitCard key={project.id} data={project} />;
         })}
       </div>
     </MacWindow>
